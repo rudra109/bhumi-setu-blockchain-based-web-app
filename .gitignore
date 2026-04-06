@@ -19,6 +19,6 @@
 # Hardhat coverage reports
 /coverage
 fabric-samples/
-.env
 bhoomi-ai-server/.env
 land-registry-api/.env
+config.bat

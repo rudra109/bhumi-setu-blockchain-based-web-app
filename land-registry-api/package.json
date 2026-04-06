@@ -4,10 +4,16 @@
   "description": "Node.js Express backend for the decentralized land registry (Hyperledger Fabric + Polygon Amoy)",
   "main": "server.js",
   "scripts": {
-    "start": "node server.js",
-    "dev": "nodemon server.js"
+    "start": "node init && node server.js",
+    "dev": "node init && nodemon server.js"
   },
-  "keywords": ["hyperledger", "fabric", "land-registry", "polygon", "ethers"],
+  "keywords": [
+    "hyperledger",
+    "fabric",
+    "land-registry",
+    "polygon",
+    "ethers"
+  ],
   "author": "",
   "license": "ISC",
   "dependencies": {
